@@ -1,0 +1,59 @@
+WSADATA
+                                    Information about the windows socket library
+SOCKET
+                                    Represents a network endpoint
+                                    Server and client each have their own socket
+                                    Server has two sockets
+                                        Listening
+                                        Connected per client
+address Length
+                                    Tells OS
+                                        how big buffer is
+                                        how many bytes are used
+                                    memory for client address information
+                                        space provided to store clients information
+                                        space used for storing clients information
+sockaddr_in
+                                    structure for ipv4 + port addresses
+                                    IP
+                                        sin_addr
+                                    PORT
+                                        sin_port
+                                    IPv4
+                                        sin_family
+                                    sin means socket internet
+                                    sin family is the protocol family
+buf
+                                    temporarily store data received from client
+data                                just a string that we return
+                                    pointer to allow access/modify memory
+                                    string literal doesn't allow memory manipulation
+WSAStartup
+                                    Must initialize a winsocket before creating any sockets
+                                    Windows Socket ANSI
+                                        ANSI is the old naming convention
+MAKEWORD
+                                    Combines two 8 bit values into a single 16 bit word
+                                    Used to tell windows what version of winsock to use
+                                    Major version, minor version
+                                    2, 2
+&wsa                                address for the configuration of the winsocket we are using
+addrlen = sizeof(cli)               max size of client information we can store
+                                    eventually returns actual size used
+                                    sizeof is size of informaiton
+                                    accept() provides how much was actually used
+memset()                            Fill a block of memory with specific byte value
+                                    initialize sockaddr_in to 0
+                                    remove garbage values
+                                    ensure proper default values
+                                        family, port, addr
+                                    basically using a clean variable for srv and cli
+                                    
+                                    network functions run inside the OS kernel
+                                    treats functions differently versus running regular c functions
+                                    user space versus kernel space
+                                    kernel reads memory including the padding
+
+                                    cpus like data to be aligned on certain boundaries
+                                    OS and network stack expect a 16 byte structure
+                                    
