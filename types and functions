@@ -56,4 +56,31 @@ memset()                            Fill a block of memory with specific byte va
 
                                     cpus like data to be aligned on certain boundaries
                                     OS and network stack expect a 16 byte structure
+socket()                            create a network socket
+                                    domain, type, protocol
+                                    AF_INET
+                                        ipv4
+                                    SOCKSTREAM
+                                        stream oriented socket
+                                    0
+                                        default protocol
+WSACleanup()                        shutdown winsock library for process
+htons                               host to network short
+                                    converts from host byte order to network byte order
+                                    byte order is how the order of bytes is stored in memory or transmitted
+                                    port is a multi byte number
+                                    sent as raw bytes across a network
+                                    port may be interpreted backwards otherwise
+                                    ip address is not a raw integer
+                                    port is just a number
+bind()                              binds an address to a socket
+                                    create a socket but it has no ip address or port
+                                    bind attaches that information
+listen()                            ready to accept incoming connections
+accept()                            accepts client connection
+                                    OS queues connections
+                                    does not automatically accept them
+recv()                              receive data from network
+sned()                              send data over networ
+
                                     

@@ -1,0 +1,39 @@
+WSAStartup()
+    version
+    details of socket implementation
+memset()
+    destination
+    character to set
+    number of characters
+socket()
+    address family
+    type of socket
+    protocol used
+bind()
+    socket
+    * of address to assign to socket
+    length of address
+accept()
+    socket
+    pointer to address of client
+    length of address
+            needs to know how much memory to use for address
+recv()
+    socket
+    buffer of incoming data
+    size of buffer
+    flags
+        how receive operation behaves
+            keep data in receive queue
+            receive urgent out of band data
+                out of band data means urgent data
+                tcp has an urgent pointer feature
+                receiver notified immediately
+            wait until buffer is completely filled
+            receive only part of the message
+                not the case for tcp
+send()
+    socket
+    pointer to data to send
+    number of bytes to send from buf
+    flags to modify send behaviour

@@ -1,0 +1,7 @@
+1.              Start up WSA library
+2.              Reserve memory of srv and cli
+3.              Create the socket
+4.              Bind the information to the socket
+6.              Listen for connections to the socket
+7.              Accept incomming connections to the socket
+8.              Close the socket
